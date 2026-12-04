@@ -2,6 +2,10 @@
 
 This file records user-visible changes in public Keva releases.
 
+## 2026.49.2 — 2026-12-04
+
+- **MiniMax M4 support.** The MiniMax provider now supports MiniMax M4: the smarter tier runs on M4 instead of MiniMax M3, and the balanced tier moves to M4 as well; the faster tier stays on MiniMax M3.1 Flash. If you had picked MiniMax, Keva keeps that choice and moves it to the new model for you. Because both the smarter and the balanced choice now run on M4, the MiniMax list shows two models instead of three. Older conversations still show which model they used.
+
 ## 2026.47.3 — 2026-11-19
 
 - **Updates download inside Keva.** The update page now downloads the new version inside Keva instead of opening the browser. The download can be paused and resumes where it stopped, even after Keva is closed. Keva checks the whole file before offering it, so a damaged download is never handed to the installer; this fixes the "There was a problem parsing the package" error some browsers caused. Android asks once for permission to install apps from Keva. "Download in browser" and "Copy download link" are still there as fallbacks. This applies to updates after this one: updating to this version still goes through the browser.
