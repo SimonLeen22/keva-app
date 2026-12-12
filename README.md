@@ -8,7 +8,7 @@
 
 Keva puts the official **Claude Code** and **OpenAI Codex** CLIs on your phone, with the model you choose. The agent works with your files, the phone's GPS and video hardware, and — with your permission — your other apps. No PC, no root, no cloud desktop.
 
-**The current Android release is 2026.49.2** — download it at [keva.chat/download](https://keva.chat/download/). It adds MiniMax M4 support: the MiniMax smarter tier now runs on MiniMax M4 instead of MiniMax M3, and the faster tier stays on MiniMax M3.1 Flash. See the [Changelog](CHANGELOG.md) for every release, and follow this repository for release notes and public documentation.
+**The current Android release is 2026.50.2** — download it at [keva.chat/download](https://keva.chat/download/). It adds GPT-6.3 Astra and GLM-5.4, and each conversation now remembers the model and reasoning depth that answered it. See the [Changelog](CHANGELOG.md) for every release, and follow this repository for release notes and public documentation.
 
 ## Why a phone can do this
 

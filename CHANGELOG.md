@@ -2,6 +2,16 @@
 
 This file records user-visible changes in public Keva releases.
 
+## 2026.50.2 — 2026-12-12
+
+- **GPT-6.3 Astra.** OpenAI's newest flagship replaces GPT-6.2 Astra on both OpenAI cards (ChatGPT plan and OpenAI API). The bundled Codex engine moves to 0.177.3, which the model requires; an existing install re-extracts it once on the first launch after updating. Conversations saved with the previous Astra still open, and the choice moves to 6.3 automatically. Replacing only the Codex engine no longer requires the full runtime's storage headroom.
+- **GLM-5.4.** GLM's flagship choice now runs GLM-5.4, the balanced choice GLM-5.3 (instead of 5.3 Flash), and the faster choice stays GLM-5.3 Flash. All three keep the 1M context window, and the GLM list now shows three models instead of two; if you had picked GLM, your choice moves with it.
+- **Conversations remember their model.** Each chat records the provider, model and reasoning depth that actually answered it. Reopening the chat restores that choice, a new chat starts from your global default, and a reply is sent with the model the conversation was using instead of whatever was picked elsewhere. If the remembered model is no longer offered, Keva moves to the next choice in the same tier and says so once, instead of silently switching you to Astra.
+- **Rename a project.** Swipe a project in the switcher and tap the pencil: the workspace folder, its conversations and the project list move together, so history and resume keep working. Duplicate names and the reserved "default" name are refused.
+- **Codex conversations stay separate.** Switching chats quickly could attach an unfinished Codex thread or a late reply to the wrong conversation; each Codex thread is now owned by the chat that started it.
+- **Recovery after a network change.** When a VPN or network switch leaves the old connection dead, a running Claude turn reconnects silently instead of failing with "connection refused". A sub-task that runs past 60 minutes now shows one calm "still waiting" line instead of a red error at 10 minutes.
+- **Titles and streaming text.** Automatic titles are generated only on the first exchange and kept out of the reply, including when the title tag arrives mid-line or is echoed on a later turn; streaming replies no longer jitter while they type out.
+
 ## 2026.49.2 — 2026-12-04
 
 - **MiniMax M4 support.** The MiniMax provider now supports MiniMax M4: the smarter tier runs on M4 instead of MiniMax M3, and the balanced tier moves to M4 as well; the faster tier stays on MiniMax M3.1 Flash. If you had picked MiniMax, Keva keeps that choice and moves it to the new model for you. Because both the smarter and the balanced choice now run on M4, the MiniMax list shows two models instead of three. Older conversations still show which model they used.
