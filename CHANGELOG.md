@@ -2,6 +2,13 @@
 
 This file records user-visible changes in public Keva releases.
 
+## 2026.52.1 — 2026-12-22
+
+- **Models and engines update inside Keva.** From this version on, Keva can update its model list and its bundled Claude Code and Codex engines from inside the app, without downloading the whole app again. A full app update is still needed when Keva itself changes.
+- **Claude Opus 5.6 and Claude Sonnet 5.6.** Both the Claude plan and the Claude API card move from 5.5 to 5.6, and a saved choice moves with them. Bundled Claude Code is now 2.1.354; the first launch after updating unpacks it once.
+- **DeepSeek-Flash on MiniMax.** MiniMax's balanced choice now runs DeepSeek-Flash (1M context) with your MiniMax key. The smarter choice stays MiniMax M4 and the faster one MiniMax M3.1 Flash.
+- **File search in Claude chats.** `grep` and `find` commands that Claude ran in a chat failed with exit code 127; they work again.
+
 ## 2026.50.2 — 2026-12-12
 
 - **GPT-6.3 Astra.** OpenAI's newest flagship replaces GPT-6.2 Astra on both OpenAI cards (ChatGPT plan and OpenAI API). The bundled Codex engine moves to 0.177.3, which the model requires; an existing install re-extracts it once on the first launch after updating. Conversations saved with the previous Astra still open, and the choice moves to 6.3 automatically. Replacing only the Codex engine no longer requires the full runtime's storage headroom.

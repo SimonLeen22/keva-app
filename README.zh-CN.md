@@ -8,7 +8,7 @@
 
 **Claude Code** 和 **Codex** 在手机上跑，模型由你选。它能处理文件，用上手机的定位和视频硬件，经你授权还能操作别的 App。不用电脑，不用 root，也不用云桌面。
 
-**当前 Android 版本为 2026.50.2**，可从 [keva.chat/download](https://keva.chat/download/) 下载。本版新增 GPT-6.3 Astra 与 GLM-5.4，并且每个会话会记住实际作答的模型与推理档。历次版本见[更新日志](CHANGELOG.md)，关注本仓库可获取版本动态和公开文档。
+**当前 Android 版本为 2026.52.1**，可从 [keva.chat/download](https://keva.chat/download/) 下载。本版新增 Claude Opus 5.6 与 Sonnet 5.6，之后的模型和引擎更新可以直接在可行里完成。历次版本见[更新日志](CHANGELOG.md)，关注本仓库可获取版本动态和公开文档。
 
 ## 手机凭什么能干这些
 
